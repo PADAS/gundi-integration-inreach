@@ -209,3 +209,9 @@ def test_auth_config_ui_schema_declares_the_form_heading():
         "ui:title": "Connection Credentials",
         "ui:description": "Enter your credentials to authenticate.",
     }
+
+
+def test_type_description_defaults_to_the_portal_text():
+    from app import settings
+
+    assert settings.INTEGRATION_TYPE_DESCRIPTION == "Ranger positions and two-way messaging beyond cell coverage."
